@@ -1,7 +1,7 @@
 ### Whoami
 
 ```dart
-class Viniciusddrft extends Developer implements PentesterAndroid {
+class Viniciusddrft extends Developer implements PentesterAndroid, CertifiedPentester {
   @override
   final Map<String, Object> data = {
     'work': '⚡️ Dev at dimep',
@@ -15,7 +15,7 @@ class Viniciusddrft extends Developer implements PentesterAndroid {
   @override
   String academicBackground = 'Technologist in Systems Analysis and Development';
   String technicalDiploma = 'Technical Course in Information Technology'
-  List<String> certifications = ['Solyd Android Pentester (SYAP)'];
+  List<String> certifications = ['Solyd Android Pentester (SYAP)', 'Solyd Certified Pentester (SYCP)''];
 
 }
 ```
