@@ -14,8 +14,11 @@ class Viniciusddrft extends Developer implements PentesterAndroid, CertifiedPent
 
   @override
   String academicBackground = 'Technologist in Systems Analysis and Development';
-  String technicalDiploma = 'Technical Course in Information Technology'
-  List<String> certifications = ['Solyd Android Pentester (SYAP)', 'Solyd Certified Pentester (SYCP)''];
+  String technicalDiploma = 'Technical Course in Information Technology';
+  List<String> certifications = [
+    'Solyd Android Pentester (SYAP)',
+    'Solyd Certified Pentester (SYCP)',
+  ];
 
 }
 ```
